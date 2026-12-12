@@ -1,0 +1,321 @@
+{
+  "scope": "Finite authored retry/correction census with privileged annotated centers; not observed model errors or FieldFinder improvement",
+  "field_personas": 3544,
+  "schedules": 21264,
+  "case_policies": 106320,
+  "policies": [
+    "source_append",
+    "operation_cache",
+    "arrival_replace",
+    "revision_ledger",
+    "max_revision_reference"
+  ],
+  "document_macro_rates": {
+    "source_append": 0.16666666666666666,
+    "operation_cache": 0.3333333333333333,
+    "arrival_replace": 0.6666666666666666,
+    "revision_ledger": 1,
+    "max_revision_reference": 1
+  },
+  "primary_ledger_minus_arrival": 0.33333333333333337,
+  "per_document": {
+    "al_0_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_1_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_2_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_3_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_4_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_5_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_6_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_7_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_8_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    },
+    "al_9_0": {
+      "source_append": 0.16666666666666666,
+      "operation_cache": 0.3333333333333333,
+      "arrival_replace": 0.6666666666666666,
+      "revision_ledger": 1,
+      "max_revision_reference": 1
+    }
+  },
+  "per_scenario": {
+    "clean": {
+      "source_append": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "operation_cache": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "arrival_replace": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "revision_ledger": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "max_revision_reference": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      }
+    },
+    "exact_retry": {
+      "source_append": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 93,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "operation_cache": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "arrival_replace": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "revision_ledger": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "max_revision_reference": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      }
+    },
+    "new_id_retry": {
+      "source_append": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 93,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "operation_cache": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 93,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "arrival_replace": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "revision_ledger": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "max_revision_reference": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      }
+    },
+    "correction": {
+      "source_append": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "operation_cache": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "arrival_replace": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "revision_ledger": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "max_revision_reference": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      }
+    },
+    "delayed_retry": {
+      "source_append": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "operation_cache": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "arrival_replace": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "revision_ledger": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "max_revision_reference": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      }
+    },
+    "out_of_order": {
+      "source_append": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "operation_cache": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "arrival_replace": {
+        "n": 3544,
+        "logical_correct": 0,
+        "source_accepted": 2,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "revision_ledger": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      },
+      "max_revision_reference": {
+        "n": 3544,
+        "logical_correct": 3544,
+        "source_accepted": 3466,
+        "semantic_errors": 0,
+        "collateral_changes": 0
+      }
+    }
+  },
+  "ledger_vs_max_revision_mark_disagreements": 0,
+  "semantic_errors": [],
+  "confidence_interval": null,
+  "uncertainty_note": "A complete finite census of authored faults; no population confidence interval or natural failure prevalence claim."
+}

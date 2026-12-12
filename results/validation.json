@@ -1,0 +1,8 @@
+{
+  "state": "pass",
+  "case_policies": 106320,
+  "independent_reduction_and_bbox_geometry": true,
+  "all_source_admissions_and_non_target_hashes_match": true,
+  "source_semantic_evaluator": "Original source evaluator outcomes retained; not independently reimplemented across all domain-specific field classes",
+  "all_original_terminal_hashes_match": true
+}

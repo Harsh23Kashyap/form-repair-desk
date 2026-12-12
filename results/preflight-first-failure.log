@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/zhou-yu/study/preflight.py", line 5, in <module>
+    actions,fields,users,annotations,doc_state,utils=load(adapt)
+                                                     ^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/zhou-yu/study/source.py", line 15, in load
+    import actions,fields,user_features,annotations,doc_state,utils
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/zhou-yu/sources/upstream/actions.py", line 10, in <module>
+    from utils import *
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/zhou-yu/sources/upstream/utils.py", line 55, in <module>
+    FILLER_FONT = ImageFont.truetype("/usr/share/fonts/truetype/DejaVuSerif.ttf", 12)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/zhou-yu/.venv/lib/python3.11/site-packages/PIL/ImageFont.py", line 880, in truetype
+    return freetype(font)
+           ^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/zhou-yu/.venv/lib/python3.11/site-packages/PIL/ImageFont.py", line 877, in freetype
+    return FreeTypeFont(font, size, index, encoding, layout_engine)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/zhou-yu/.venv/lib/python3.11/site-packages/PIL/ImageFont.py", line 285, in __init__
+    self.font = core.getfont(
+                ^^^^^^^^^^^^^
+OSError: cannot open resource

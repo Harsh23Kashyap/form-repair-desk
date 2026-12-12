@@ -1,0 +1,18 @@
+{
+  "state": "scoped_native_checks_pass",
+  "all40document_persona_views_loaded": true,
+  "first_and_last_fields_checked": "first default plus last field in every loaded world",
+  "all24schedule_control_combinations_checked": true,
+  "finite_playback": "Event0\u21922thenPlaybuttonrestored",
+  "actual_undo_export": "native-export-validation.json",
+  "phone390": "Initialandcompactfollowupscreenshotsinspected;fullwidthfieldselector;documentwidth390scroll390;viewportreset",
+  "keyboard_skip": "Enter focuses workbench",
+  "real404": "Withheldcompressedal0p0hidesstaleapp/alert;restore+TryagainrecoversLastName",
+  "manual_gaps": [
+    "Spoken screen-reader",
+    "Exhaustive contrast",
+    "OS reduced-motion",
+    "Lighthouse"
+  ],
+  "viewport_restored": true
+}

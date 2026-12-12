@@ -1,0 +1,7 @@
+{
+  "state": "pass",
+  "case_policies": 106320,
+  "independent_exact_fraction_document_aggregation": true,
+  "all_scenario_logical_and_source_acceptance_counts_match": true,
+  "reference_disagreements_match": true
+}

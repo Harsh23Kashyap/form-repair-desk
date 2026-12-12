@@ -1,0 +1,8 @@
+{
+  "state": "pass",
+  "actual_download": "form-review-al_0_0-p0-f0-exact_retry.json",
+  "source_case_and_world_hashes_match": true,
+  "all_recorded_final_logical_and_source_outcomes_match": true,
+  "exploratory_undo_empty_state_matches_source_snapshot": true,
+  "undo_has_no_saved_evaluation": true
+}

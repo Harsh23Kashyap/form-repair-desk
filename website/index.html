@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A source-bound FormGym editor reliability study and replay desk for duplicate and out-of-order edits."
+    />
+    <title>Form Repair — Harsh Kashyap</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#workbench">Skip to repair workbench</a>
+    <header>
+      <a class="brand" href="#">Form <i>Repair</i></a>
+      <nav aria-label="Main">
+        <a href="#workbench">Replay</a><a href="#finding">Finding</a
+        ><a href="#evidence">Sources</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">A FormGym editor reliability study</p>
+          <h1>A retry shouldn’t<br />rewrite the form.</h1>
+        </div>
+        <div>
+          <p class="lede">
+            Send the same edit twice. Or let an old edit arrive late. Watch the
+            source editor and a revision-aware wrapper handle the same
+            operations.
+          </p>
+          <p class="scope">
+            Authored faults · released field layouts · annotated centers
+            supplied
+          </p>
+        </div>
+      </section>
+      <section id="workbench" tabindex="-1">
+        <div class="controls">
+          <label>Document layout<select id="doc"></select></label
+          ><label>Synthetic persona<select id="persona"></select></label
+          ><label
+            >Fault schedule<select id="scenario">
+              <option value="exact_retry">Identical retry</option>
+              <option value="clean">Clean write</option>
+              <option value="new_id_retry">Retry with a new ID</option>
+              <option value="correction">Correction</option>
+              <option value="delayed_retry">Delayed retry</option>
+              <option value="out_of_order">Old revision arrives last</option>
+            </select></label
+          >
+        </div>
+        <div id="loading" role="status">
+          Loading saved source-action traces…
+        </div>
+        <div id="error" role="alert" hidden>
+          <p>
+            The saved trace could not load. Previous case results are hidden.
+          </p>
+          <button id="retry">Try again</button>
+        </div>
+        <div id="loaded" hidden>
+          <div class="workspace">
+            <aside>
+              <label>Target field<select id="field"></select></label>
+              <p class="map-note">
+                Released annotation geometry, drawn as a schematic. This is not
+                the original PDF.
+              </p>
+              <svg
+                id="map"
+                role="img"
+                aria-label="Schematic field layout with selected target highlighted"
+              ></svg>
+              <p id="field-note"></p>
+            </aside>
+            <section class="replay">
+              <div class="trace-heading">
+                <div>
+                  <p class="eyebrow">Same events, different state</p>
+                  <h2 id="case-title"></h2>
+                </div>
+                <button id="export">Export review</button>
+              </div>
+              <label class="control-choice"
+                >Comparison control<select id="baseline">
+                  <option value="source_append">Unchanged source append</option>
+                  <option value="operation_cache">Operation-ID cache</option>
+                  <option value="arrival_replace">
+                    Arrival-order replacement
+                  </option>
+                  <option value="max_revision_reference">
+                    Maximum-revision reference
+                  </option>
+                </select></label
+              >
+              <div class="transport">
+                <button id="previous">Previous event</button
+                ><button id="play">Play trace</button
+                ><button id="next">Next event</button
+                ><span id="step" role="status"></span>
+              </div>
+              <ol id="events" aria-label="Authored input events"></ol>
+              <div class="comparison">
+                <section>
+                  <h3 id="baseline-title"></h3>
+                  <p id="baseline-action" class="decision"></p>
+                  <div id="baseline-marks" class="marks"></div>
+                  <p id="baseline-result"></p>
+                </section>
+                <section>
+                  <h3>Revision ledger</h3>
+                  <p id="ledger-action" class="decision"></p>
+                  <div id="ledger-marks" class="marks"></div>
+                  <p id="ledger-result"></p>
+                  <button id="undo">Explore undo of last accepted write</button>
+                </section>
+              </div>
+              <p id="undo-note" role="status"></p>
+              <details>
+                <summary>Exact field geometry and scoring boundary</summary>
+                <p id="geometry"></p>
+                <p>
+                  Every policy receives the same field identity, revision, value
+                  and annotated center. The ledger manages writes; it cannot
+                  correct a wrong field, wrong value or wrong localization.
+                  Source acceptance also depends on the original domain-specific
+                  value parser and neighboring marks.
+                </p>
+              </details>
+            </section>
+          </div>
+        </div>
+      </section>
+      <section id="finding" class="finding">
+        <p class="eyebrow">The finite-census result</p>
+        <h2 id="finding-title">Recorded outcomes are loading.</h2>
+        <div id="aggregate"></div>
+        <p>
+          These are deliberately constructed retry and correction faults. They
+          do not measure how often agents make those errors. The
+          maximum-revision reference is a strong conventional control; matching
+          it establishes integration consistency, not a new state-management
+          algorithm.
+        </p>
+      </section>
+      <section id="evidence">
+        <p class="eyebrow">Research and limits</p>
+        <h2>Give iterative corrections a dependable editor.</h2>
+        <p>
+          FormGym studies document-style form filling and finds that
+          localization remains difficult. Its iterative setting allows
+          corrections, but an editor also needs clear behavior for repeated and
+          stale writes. This study tests that engineering boundary using the
+          released actions and evaluator.
+        </p>
+        <details>
+          <summary>Paper, checkpoint availability and source scope</summary>
+          <p>
+            <a href="https://aclanthology.org/2026.eacl-long.175/"
+              >Toles, Song, Singh and Yu — FormGym</a
+            >. All 15 pages and seven figures were read. The pinned release
+            requires a local FieldFinder checkpoint; no checkpoint weights or
+            download link were identified in the checked release. FieldFinder
+            and the paper's vision-language-agent benchmark were not run. No
+            model accuracy improvement is claimed.
+          </p>
+          <p>
+            <a
+              href="https://github.com/mtoles/FormGym/tree/541d2761326d9738dc82444d8ebffba49aa4b0b4"
+              >Pinned MIT source</a
+            >. Its original action, state and evaluator bodies remain unchanged.
+            The Linux-only font lookup was redirected to a hash-pinned copy of
+            the same DejaVu Serif resource on macOS; the first failure and
+            adaptation are retained. This is an environment adaptation, not an
+            untouched original runtime.
+          </p>
+        </details>
+        <details>
+          <summary>Protocol, independent checks and complete records</summary>
+          <p id="validation-note"></p>
+          <p>
+            <a href="https://github.com/Harsh23Kashyap/form-repair-desk"
+              >Protocol, first outcomes, code and attribution</a
+            >. Synthetic personas are from the public benchmark. Original PDF
+            images are not redistributed; this tool only draws numerical
+            annotation geometry. Source semantic outcomes are preserved, while
+            the independent validator reconstructs state reduction, bounding
+            boxes and center admission. It does not independently reimplement
+            every domain-specific semantic parser.
+          </p>
+          <p>
+            Manual spoken-screen-reader, exhaustive contrast, OS reduced-motion
+            and Lighthouse checks remain incomplete. No emails, actual
+            signatures or form submissions are sent.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      Harsh Kashyap · Independent editor reliability study<a href="#"
+        >Back to top ↑</a
+      >
+    </footer>
+  </body>
+</html>

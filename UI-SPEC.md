@@ -1,0 +1,7 @@
+# Form Repair — design contract
+
+A practical editor review tool, not a paper landing page. Lead with the source-bound question: what happens when an edit arrives twice or out of order? A schematic of a released field layout sits beside a focused event trace. Source append is compared with a revision ledger; conventional controls remain one click away. Show logical revision consistency separately from the original evaluator's acceptance. Do not imply the scripted faults came from agents or that annotated centers were predicted.
+
+Visual direction: ink-on-paper editor, white document canvas, muted cobalt current-field marks and orange rejected events. The actual document geometry supplies the dominant drawing. No copied PDF images. Field map is schematic, with a field select alternative for keyboard/screen readers. Controls are readable and at least 44px. Exact empty writes are labeled intentional blank. Small layouts stack the document and trace panels without document overflow.
+
+Opt-in event motion is finite at three input events and stops on new selection or hidden page. Reduced-motion advances one step. Undo is an explicitly exploratory local state and does not overwrite recorded outcomes or display a saved score for an unevaluated state. Exports carry source case/world hashes, authored schedule, policy, step and local-undo status. Error/retry hides stale case data. No signing or submission action.

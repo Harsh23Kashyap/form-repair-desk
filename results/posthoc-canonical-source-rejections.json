@@ -1,0 +1,629 @@
+{
+  "scope": "Posthoc source-evaluator diagnostic; no method tuning",
+  "cases": [
+    {
+      "file": "al_1_0-p0.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_1_0-p0.json",
+      "name": "PreviousLengthEmployed",
+      "value": "8",
+      "inside": [
+        "8"
+      ]
+    },
+    {
+      "file": "al_1_0-p1.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "60",
+      "inside": [
+        "60"
+      ]
+    },
+    {
+      "file": "al_1_0-p1.json",
+      "name": "PreviousLengthEmployed",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_1_0-p2.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "72",
+      "inside": [
+        "72"
+      ]
+    },
+    {
+      "file": "al_1_0-p2.json",
+      "name": "PreviousLengthEmployed",
+      "value": "24",
+      "inside": [
+        "24"
+      ]
+    },
+    {
+      "file": "al_1_0-p3.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "84",
+      "inside": [
+        "84"
+      ]
+    },
+    {
+      "file": "al_1_0-p3.json",
+      "name": "PreviousLengthEmployed",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_2_0-p0.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_2_0-p0.json",
+      "name": "PreviousLengthEmployed",
+      "value": "8",
+      "inside": [
+        "8"
+      ]
+    },
+    {
+      "file": "al_2_0-p0.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_2_0-p1.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "36",
+      "inside": [
+        "36"
+      ]
+    },
+    {
+      "file": "al_2_0-p1.json",
+      "name": "PreviousLengthEmployed",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_2_0-p1.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "60",
+      "inside": [
+        "60"
+      ]
+    },
+    {
+      "file": "al_2_0-p2.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_2_0-p2.json",
+      "name": "PreviousLengthEmployed",
+      "value": "24",
+      "inside": [
+        "24"
+      ]
+    },
+    {
+      "file": "al_2_0-p2.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "72",
+      "inside": [
+        "72"
+      ]
+    },
+    {
+      "file": "al_2_0-p3.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "84",
+      "inside": [
+        "84"
+      ]
+    },
+    {
+      "file": "al_2_0-p3.json",
+      "name": "PreviousLengthEmployed",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_2_0-p3.json",
+      "name": "JointPreviousLengthEmployed",
+      "value": "84",
+      "inside": [
+        "84"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "300",
+      "inside": [
+        "300"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "PreviousEmployerYearsAndMonths",
+      "value": "6",
+      "inside": [
+        "6"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "NearestRelativeYears",
+      "value": "240",
+      "inside": [
+        "240"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "24",
+      "inside": [
+        "24"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "JointEmployerLengthYearsAndMonths",
+      "value": "299",
+      "inside": [
+        "299"
+      ]
+    },
+    {
+      "file": "al_5_0-p0.json",
+      "name": "JointPreviousEmployerYearsAndMonths",
+      "value": "6",
+      "inside": [
+        "6"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "36",
+      "inside": [
+        "36"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "288",
+      "inside": [
+        "288"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "PreviousEmployerYearsAndMonths",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "NearestRelativeYears",
+      "value": "360",
+      "inside": [
+        "360"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "JointEmployerLengthYearsAndMonths",
+      "value": "287",
+      "inside": [
+        "287"
+      ]
+    },
+    {
+      "file": "al_5_0-p1.json",
+      "name": "JointPreviousEmployerYearsAndMonths",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "84",
+      "inside": [
+        "84"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "276",
+      "inside": [
+        "276"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "PreviousEmployerYearsAndMonths",
+      "value": "18",
+      "inside": [
+        "18"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "NearestRelativeYears",
+      "value": "480",
+      "inside": [
+        "480"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "72",
+      "inside": [
+        "72"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "JointEmployerLengthYearsAndMonths",
+      "value": "275",
+      "inside": [
+        "275"
+      ]
+    },
+    {
+      "file": "al_5_0-p2.json",
+      "name": "JointPreviousEmployerYearsAndMonths",
+      "value": "18",
+      "inside": [
+        "18"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "84",
+      "inside": [
+        "84"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "120",
+      "inside": [
+        "120"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "264",
+      "inside": [
+        "264"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "PreviousEmployerYearsAndMonths",
+      "value": "24",
+      "inside": [
+        "24"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "NearestRelativeYears",
+      "value": "600",
+      "inside": [
+        "600"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "96",
+      "inside": [
+        "96"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "JointEmployerLengthYearsAndMonths",
+      "value": "263",
+      "inside": [
+        "263"
+      ]
+    },
+    {
+      "file": "al_5_0-p3.json",
+      "name": "JointPreviousEmployerYearsAndMonths",
+      "value": "24",
+      "inside": [
+        "24"
+      ]
+    },
+    {
+      "file": "al_6_0-p1.json",
+      "name": "PreviousEmployerYears",
+      "value": "1",
+      "inside": [
+        "1"
+      ]
+    },
+    {
+      "file": "al_6_0-p2.json",
+      "name": "PreviousEmployerYears",
+      "value": "1",
+      "inside": [
+        "1"
+      ]
+    },
+    {
+      "file": "al_6_0-p3.json",
+      "name": "PreviousEmployerYears",
+      "value": "2",
+      "inside": [
+        "2"
+      ]
+    },
+    {
+      "file": "al_7_0-p0.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "300",
+      "inside": [
+        "300"
+      ]
+    },
+    {
+      "file": "al_7_0-p1.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "288",
+      "inside": [
+        "288"
+      ]
+    },
+    {
+      "file": "al_7_0-p2.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "276",
+      "inside": [
+        "276"
+      ]
+    },
+    {
+      "file": "al_7_0-p3.json",
+      "name": "EmployerLengthYearsAndMonths",
+      "value": "264",
+      "inside": [
+        "264"
+      ]
+    },
+    {
+      "file": "al_8_0-p0.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "24",
+      "inside": [
+        "24"
+      ]
+    },
+    {
+      "file": "al_8_0-p0.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_8_0-p0.json",
+      "name": "JointTimeAtPreviousAddressYearsAndMonths",
+      "value": "24",
+      "inside": [
+        "24"
+      ]
+    },
+    {
+      "file": "al_8_0-p0.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "12",
+      "inside": [
+        "12"
+      ]
+    },
+    {
+      "file": "al_8_0-p1.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_8_0-p1.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "36",
+      "inside": [
+        "36"
+      ]
+    },
+    {
+      "file": "al_8_0-p1.json",
+      "name": "JointTimeAtPreviousAddressYearsAndMonths",
+      "value": "60",
+      "inside": [
+        "60"
+      ]
+    },
+    {
+      "file": "al_8_0-p1.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_8_0-p2.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "72",
+      "inside": [
+        "72"
+      ]
+    },
+    {
+      "file": "al_8_0-p2.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "48",
+      "inside": [
+        "48"
+      ]
+    },
+    {
+      "file": "al_8_0-p2.json",
+      "name": "JointTimeAtPreviousAddressYearsAndMonths",
+      "value": "96",
+      "inside": [
+        "96"
+      ]
+    },
+    {
+      "file": "al_8_0-p2.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "84",
+      "inside": [
+        "84"
+      ]
+    },
+    {
+      "file": "al_8_0-p3.json",
+      "name": "JointTimeAtAddressYearsAndMonths",
+      "value": "96",
+      "inside": [
+        "96"
+      ]
+    },
+    {
+      "file": "al_8_0-p3.json",
+      "name": "TimeAtAddressYearsAndMonths",
+      "value": "84",
+      "inside": [
+        "84"
+      ]
+    },
+    {
+      "file": "al_8_0-p3.json",
+      "name": "JointTimeAtPreviousAddressYearsAndMonths",
+      "value": "120",
+      "inside": [
+        "120"
+      ]
+    },
+    {
+      "file": "al_8_0-p3.json",
+      "name": "TimeAtPreviousAddressYearsAndMonths",
+      "value": "120",
+      "inside": [
+        "120"
+      ]
+    },
+    {
+      "file": "al_9_0-p1.json",
+      "name": "PreviousEmployerYears",
+      "value": "1",
+      "inside": [
+        "1"
+      ]
+    },
+    {
+      "file": "al_9_0-p2.json",
+      "name": "PreviousEmployerYears",
+      "value": "1",
+      "inside": [
+        "1"
+      ]
+    },
+    {
+      "file": "al_9_0-p3.json",
+      "name": "PreviousEmployerYears",
+      "value": "2",
+      "inside": [
+        "2"
+      ]
+    }
+  ]
+}
