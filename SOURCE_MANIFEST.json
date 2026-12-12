@@ -1,0 +1,27 @@
+{
+  "paper_url": "https://aclanthology.org/2026.eacl-long.175/",
+  "paper_sha256": "6ca6295cfdec83d9d8b7768f33f368849245d7a3243cab355af6bd7292c1237b",
+  "source_url": "https://github.com/mtoles/formgym",
+  "source_pin": "541d2761326d9738dc82444d8ebffba49aa4b0b4",
+  "files": {
+    "README.md": "94dc6240c46a7a5027a5494742c5034b84b352f1d93e711c9dc5f0a72ad1ecaf",
+    "LICENSE.md": "e6df2cb27d4ce8fa7b752ed027b4c7cf279c9632a1148fbedaa5a4257de7c76a",
+    "actions.py": "6f8ea28772f1d19128531115decfa709752742f69539245fc01bcb1d91ebd750",
+    "utils.py": "d82dcb462ca89ab2d66f88aed0c3eff7b4b0b6f1b9126ade531b9b69ea4acdce",
+    "doc_state.py": "ab4d9240cf46c79c6892501deadf1e166e0e099965d5c6021df16dd64210cdad",
+    "fields.py": "0cbeab737cfb985445468351853f7e0d9be4d568f819c8cbe501b99458118d18",
+    "user_features.py": "5bf77f9e031f65c45521062559eda9060a37045b62aa4f9535b4ab3bbbd608db",
+    "annotations.py": "c578e1f8344cd39f6baf36d752a853fc19ef0aa00ec9c86ab2e355d762726c4f",
+    "tasks.py": "bf2764f05c57b11c45bdda85fff5c44d8bffab4b5df084f3ea54ba89cd129038",
+    "annotations/al_0_0.json": "449c337077a1082467a61365b313389c07ffd5ead283cee8c8a9dd334f5d46d1",
+    "annotations/al_1_0.json": "983e6f1c97d890330186e05045c58a1b419fc1d9c631f38e815228c1e0cc98a8",
+    "annotations/al_2_0.json": "3e5d003d742e433006d53179f490447f994655592883e3f277069ea6ffe8ba84",
+    "annotations/al_3_0.json": "297bfbd34e53bbf502c28437021e68b66766de7e8e622313f6b5db346993ca06",
+    "annotations/al_4_0.json": "7de62a6dbc8ccf9431a1d70e59047cfd6201165bec1f11563c31dac7f8d63c65",
+    "annotations/al_5_0.json": "931ad0cf8437e41cf254df808e4556a22415f09c569973cd4723ac7958e357b0",
+    "annotations/al_6_0.json": "e8a0ec24d7038aae738c04e0879cb5a33da72f853950054498366ce9cd06f3a5",
+    "annotations/al_7_0.json": "f239fd7806145f11d5f911ccad668ee82e2b7bb0bb4f29417d0fe20a6d3b2ae4",
+    "annotations/al_8_0.json": "f116f83162088cdc72c54cbdd495a9a66d6163b2eb0fe07a6d706e55e90bb9a4",
+    "annotations/al_9_0.json": "0f8648d8fb86f8262b90baaddf799531e183438303fbf9a8740ceabd7da827a6"
+  }
+}
