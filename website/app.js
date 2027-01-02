@@ -223,6 +223,13 @@ async function load() {
     if (own !== ticket) return;
     $("loading").hidden = true;
     $("error").hidden = false;
+  } finally {
+    if (own === ticket && document.documentElement.hasAttribute("data-evidence-loading")) {
+      document.documentElement.removeAttribute("data-evidence-loading");
+      if (["#finding", "#evidence"].includes(location.hash)) {
+        $(location.hash.slice(1)).scrollIntoView({ behavior: "instant" });
+      }
+    }
   }
 }
 for (let i = 0; i < 10; i++) {
